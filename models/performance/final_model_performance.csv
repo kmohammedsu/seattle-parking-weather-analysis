@@ -1,2 +1,0 @@
-rmse,mae,r2,n_test,n_train,n_blockfaces,best_iteration,trained_at,n_features,split
-0.18527005182691525,0.1400292796773727,0.4024803390216257,4372,17488,957,2737,2026-12-09T23:10:10.069542,29,temporal
